@@ -1,5 +1,3 @@
-# Resources
-
 ## For those new to Java
 If you are new to Java, then don't worry. We are able to accomodate that. Here is a list of resources to quickly learn Java:
 * [Java A Beginner's Guide Textbook](https://drive.google.com/open?id=0B2o6i0vq95LJdkxpRDVjRWdDV2s) - Go through Ch 1 - 7. Do all the `Try This` activities
