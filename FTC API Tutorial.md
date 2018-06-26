@@ -1,1 +1,0 @@
-# Op Mode Basic Strucutre
