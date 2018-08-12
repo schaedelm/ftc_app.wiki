@@ -13,7 +13,7 @@ Congrats! Your onboarding process is a bit faster. Now your task is to get famil
 
  We have an easy to understand tutorial that is custom written to easily grasp the foundations of the FTC API. When you feel comfortable with Java just continue on [here](https://github.com/schaedelm/ftc_app/wiki/FTC-API-Tutorial)
 
-## Misc
+## Extra Tutorials
 
 * [FTC Android Tutorial](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/android-studio-tutorial.pdf)
 * [FTC Youtube Tutorial Series - Android Studio](https://www.youtube.com/watch?v=uTjYo9w0TaY)
